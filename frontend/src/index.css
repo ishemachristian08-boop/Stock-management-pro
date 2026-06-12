@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: #e5e7eb;
+  }
+  .dark * {
+    border-color: #334155;
+  }
+  body {
+    background-color: #f9fafb;
+    color: #111827;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  .dark body {
+    background-color: #0f172a;
+    color: #f3f4f6;
+  }
+}
+
+@layer components {
+  .card {
+    background-color: white;
+    border-radius: 0.75rem;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  }
+  .dark .card {
+    background-color: #1e293b;
+    border-color: #334155;
+  }
+  .btn-primary {
+    background-color: #2563eb;
+    color: white;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s;
+  }
+  .btn-primary:hover {
+    background-color: #1d4ed8;
+  }
+  .btn-secondary {
+    background-color: #e5e7eb;
+    color: #111827;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s;
+  }
+  .dark .btn-secondary {
+    background-color: #374151;
+    color: white;
+  }
+  .btn-secondary:hover {
+    background-color: #d1d5db;
+  }
+  .dark .btn-secondary:hover {
+    background-color: #4b5563;
+  }
+  .input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    background-color: white;
+    color: #111827;
+    outline: none;
+  }
+  .dark .input {
+    border-color: #334155;
+    background-color: #1e293b;
+    color: white;
+  }
+  .input:focus {
+    box-shadow: 0 0 0 2px #3b82f6;
+    border-color: transparent;
+  }
+  .sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    color: #4b5563;
+    transition: background-color 0.2s;
+  }
+  .dark .sidebar-link {
+    color: #d1d5db;
+  }
+  .sidebar-link:hover {
+    background-color: #f9fafb;
+  }
+  .dark .sidebar-link:hover {
+    background-color: #1f2937;
+  }
+  .sidebar-link.active {
+    background-color: #eff6ff;
+    color: #2563eb;
+  }
+  .dark .sidebar-link.active {
+    background-color: rgba(30, 58, 138, 0.2);
+    color: #60a5fa;
+  }
+}
